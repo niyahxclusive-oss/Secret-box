@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tell Me Something... 🤫</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+    <style>
+        body { background: linear-gradient(135deg, #fce4ec 0%, #f3e5f5 100%); font-family: 'Poppins', sans-serif; display: flex; justify-content: center; align-items: center; height: 100vh; margin: 0; overflow: hidden; }
+        .container { background: rgba(255, 255, 255, 0.85); backdrop-filter: blur(12px); padding: 40px 25px; border-radius: 30px; box-shadow: 0 20px 40px rgba(255, 75, 180, 0.15); width: 85%; max-width: 380px; text-align: center; border: 1px solid rgba(255, 255, 255, 0.6); animation: fadeIn 0.8s ease-out; }
+        @keyframes fadeIn { from { opacity: 0; transform: translateY(20px); } to { opacity: 1; transform: translateY(0); } }
+        .pfp-placeholder { width: 70px; height: 70px; background: #ff4081; margin: -75px auto 15px; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-size: 30px; border: 4px solid white; box-shadow: 0 5px 15px rgba(0,0,0,0.1); }
+        h2 { color: #d81b60; font-size: 20px; margin-bottom: 8px; letter-spacing: -0.5px; }
+        p { color: #880e4f; font-size: 13px; margin-bottom: 25px; line-height: 1.5; }
+        textarea { width: 100%; height: 130px; border: 1.5px solid rgba(255, 64, 129, 0.2); border-radius: 15px; padding: 15px; box-sizing: border-box; background: white; outline: none; font-size: 14px; resize: none; transition: 0.3s; }
+        textarea:focus { border-color: #ff4081; box-shadow: 0 0 10px rgba(255, 64, 129, 0.1); }
+        .submit-btn { background: #ff4081; color: white; border: none; padding: 14px; border-radius: 50px; font-size: 16px; font-weight: 600; cursor: pointer; margin-top: 20px; width: 100%; box-shadow: 0 6px 20px rgba(255, 64, 129, 0.3); transition: 0.3s; }
+        .submit-btn:hover { background: #e91e63; transform: translateY(-2px); }
+        .footer { margin-top: 20px; font-size: 11px; color: #ad1457; opacity: 0.6; }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <div class="pfp-placeholder">🤫</div>
+    <h2>Tell me something you've NEVER told anyone...</h2>
+    <p>Everything is 100% anonymous. I'll post the craziest ones on my story! 😈</p>
+    
+    <form id="secretForm" action="https://docs.google.com/forms/u/0/d/e/1FAIpQLSeOkpYUvM0VgwB8h49ilsNAMdD0UlI_9isjslV1ijqKv_9HGA/formResponse" method="POST" target="hidden_iframe">
+        <textarea name="entry.812745348" placeholder="Type your darkest secret here..." required></textarea>
+        <button type="submit" class="submit-btn">Send Secretly 💌</button>
+    </form>
+
+    <iframe name="hidden_iframe" id="hidden_iframe" style="display:none;"></iframe>
+    <div class="footer">🔒 Fully Anonymous & Encrypted</div>
+</div>
+
+<script>
+    const form = document.getElementById('secretForm');
+    form.onsubmit = function() {
+        document.querySelector('.submit-btn').innerHTML = "Sending... ✨";
+        setTimeout(function() {
+            window.location.href = "https://www.profitablecpmratenetwork.com/aeiur32sbi?key=bef657fe33d643f9d142a304ce37ea20"; 
+        }, 1200); 
+    };
+</script>
+
+</body>
+</html>
